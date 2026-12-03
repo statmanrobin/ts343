@@ -2,16 +2,16 @@
 \alias{Wages}
 \docType{data}
 \title{
-Average Hourly Wage *1972-2023)
+Average Hourly Wage (1972-2025)
 }
 \description{
-Yealy data (1972-2023) on the average hourly wage for workers in three employment sectors: Durable goods, Wholesale sales, and retail sales
+Yealy data (1972-2025) on the average hourly wage for workers in three employment sectors: Durable goods, Wholesale sales, and retail sales
 }
 \usage{data("Wages")}
 \format{
-  A data frame with 52 observations on the following 4 variables.
+  A data frame with observations on the following 4 variables.
   \describe{
-    \item{\code{Year}}{Year (1972 to 2023)}
+    \item{\code{Year}}{Year (1972 to 2025)}
     \item{\code{Durable}}{Average hourly wage (in dollars) for workers in the durable goods sector}
     \item{\code{Wholesale}}{Average hourly wage (in dollars) for workers in the wholesale sales sector}
     \item{\code{Retail}}{Average hourly wage (in dollars) for workers in the retail sales sector}
