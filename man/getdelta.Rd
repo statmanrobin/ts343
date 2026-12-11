@@ -2,7 +2,7 @@
 % Please edit documentation in R/getdelta.R
 \name{getdelta}
 \alias{getdelta}
-\title{Compute the estimate for the constant term (delta) when fitting  ARIMA(p,0,q)}
+\title{Compute the estimate for the constant term (delta) when fitting ARIMA(p,0,q)}
 \usage{
 getdelta(armamodel)
 }
@@ -10,8 +10,8 @@ getdelta(armamodel)
 \item{armamodel}{The result of an ARIMA(p,0,q) fit with constant term included}
 }
 \value{
-The estimated value for delta, he constnat term in the ARIMA(p,0,q) model
+The estimated value for delta, the constant term in the ARIMA(p,0,q) model
 }
 \description{
-Compute the estimate for the constant term (delta) when fitting  ARIMA(p,0,q)
+Compute the estimate for the constant term (delta) when fitting ARIMA(p,0,q)
 }

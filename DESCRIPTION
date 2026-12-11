@@ -8,10 +8,12 @@ Description: Material is provided to support the Stat 343 (Time Series) course.
     Functions for describing and analyzing time series.
     Some time series datasets.
 License: GPL (>= 2)
-Depends: R (>= 2.10),
+Depends: 
+    R (>= 3.5),
     PolynomF,
-     stringr,
-     pracma
+    stringr,
+    pracma,
+    tibble
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.2.3
+Config/roxygen2/version: 8.0.0
