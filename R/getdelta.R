@@ -1,10 +1,8 @@
-#' Compute the estimate for the constant term (delta) when fitting  ARIMA(p,0,q)
+#' Compute the estimate for the constant term (delta) when fitting ARIMA(p,0,q)
 #'
-#' @param armamodel  The result of an ARIMA(p,0,q) fit with constant term included
-#'
-#' @return The estimated value for delta, he constnat term in the ARIMA(p,0,q) model
+#' @param armamodel The result of an ARIMA(p,0,q) fit with constant term included
+#' @return The estimated value for delta, the constant term in the ARIMA(p,0,q) model
 #' @export
-#'
 
 
 getdelta=function(armamodel){
